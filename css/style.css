@@ -207,6 +207,8 @@ body {
     box-shadow: var(--shadow);
     text-align: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    position: relative;
 }
 
 .problem-card:hover {
@@ -223,7 +225,6 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
-    z-index: 1;
 }
 
 /* Icon styles with geometric shapes */
@@ -552,6 +553,8 @@ body {
     border-radius: 12px;
     text-align: center;
     transition: transform 0.3s ease;
+    overflow: hidden;
+    position: relative;
 }
 
 .metric-box:hover {
@@ -568,7 +571,6 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
-    z-index: 1;
 }
 
 .dollar-icon::before {
@@ -762,6 +764,8 @@ body {
     border-radius: 12px;
     box-shadow: var(--shadow);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    position: relative;
 }
 
 .eval-card:hover {
@@ -778,7 +782,6 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
-    z-index: 1;
 }
 
 .monitor-icon {
