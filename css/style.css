@@ -223,6 +223,7 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
+    z-index: 1;
 }
 
 /* Icon styles with geometric shapes */
@@ -567,6 +568,7 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
+    z-index: 1;
 }
 
 .dollar-icon::before {
@@ -776,6 +778,7 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
+    z-index: 1;
 }
 
 .monitor-icon {
