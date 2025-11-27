@@ -215,8 +215,99 @@ body {
 }
 
 .problem-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* Icon styles with geometric shapes */
+.stat-icon {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.stat-icon::before {
+    content: '';
+    width: 40px;
+    height: 30px;
+    border-left: 3px solid white;
+    border-bottom: 3px solid white;
+    position: relative;
+}
+
+.stat-icon::after {
+    content: '';
+    position: absolute;
+    width: 30px;
+    height: 15px;
+    border-top: 3px solid white;
+    border-right: 3px solid white;
+    right: 15px;
+    top: 25px;
+}
+
+.alert-icon {
+    background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+}
+
+.alert-icon::before {
+    content: '!';
+    color: white;
     font-size: 3rem;
-    margin-bottom: 1rem;
+    font-weight: 800;
+}
+
+.industry-icon {
+    background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+}
+
+.industry-icon::before {
+    content: '';
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 40px solid white;
+    position: absolute;
+    bottom: 15px;
+}
+
+.industry-icon::after {
+    content: '';
+    width: 8px;
+    height: 20px;
+    background: white;
+    position: absolute;
+    top: 10px;
+    left: 36px;
+}
+
+.people-icon {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.people-icon::before {
+    content: '';
+    width: 25px;
+    height: 25px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+}
+
+.people-icon::after {
+    content: '';
+    width: 40px;
+    height: 25px;
+    background: white;
+    border-radius: 50% 50% 0 0;
+    position: absolute;
+    bottom: 15px;
 }
 
 .problem-card h3 {
@@ -246,6 +337,15 @@ body {
     padding: 2rem;
     border-radius: 12px;
     box-shadow: var(--shadow);
+    border-left: 4px solid var(--primary-color);
+}
+
+.cause-category.natural {
+    border-left-color: #10b981;
+}
+
+.cause-category.technogenic {
+    border-left-color: #ef4444;
 }
 
 .cause-category h4 {
@@ -376,14 +476,16 @@ body {
     margin-bottom: 4rem;
 }
 
-.cost-breakdown, .benefits-breakdown {
+.cost-breakdown,
+.benefits-breakdown {
     background: white;
     padding: 2rem;
     border-radius: 12px;
     box-shadow: var(--shadow);
 }
 
-.cost-breakdown h3, .benefits-breakdown h3 {
+.cost-breakdown h3,
+.benefits-breakdown h3 {
     font-size: 1.5rem;
     margin-bottom: 1.5rem;
     color: var(--primary-color);
@@ -456,8 +558,76 @@ body {
 }
 
 .metric-icon {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.dollar-icon::before {
+    content: '$';
+    font-size: 2rem;
+    font-weight: 800;
+    color: white;
+}
+
+.chart-icon::before {
+    content: '';
+    width: 30px;
+    height: 20px;
+    border-left: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.chart-icon::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 12px;
+    border-top: 2px solid white;
+    border-right: 2px solid white;
+    right: 15px;
+    bottom: 18px;
+}
+
+.time-icon::before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.time-icon::after {
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 12px;
+    background: white;
+    top: 18px;
+    left: 29px;
+}
+
+.target-icon::before {
+    content: '';
+    width: 35px;
+    height: 35px;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.target-icon::after {
+    content: '';
+    width: 20px;
+    height: 20px;
+    border: 3px solid white;
+    border-radius: 50%;
+    position: absolute;
 }
 
 .metric-value {
@@ -598,8 +768,87 @@ body {
 }
 
 .eval-icon {
-    font-size: 3rem;
-    margin-bottom: 1rem;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.monitor-icon {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.monitor-icon::before {
+    content: '';
+    width: 45px;
+    height: 30px;
+    border: 3px solid white;
+    border-radius: 4px;
+}
+
+.monitor-icon::after {
+    content: '';
+    width: 25px;
+    height: 15px;
+    border-left: 3px solid white;
+    border-bottom: 3px solid white;
+    position: absolute;
+    left: 20px;
+    top: 25px;
+}
+
+.economic-icon {
+    background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.economic-icon::before {
+    content: '';
+    width: 35px;
+    height: 45px;
+    border: 3px solid white;
+    border-radius: 4px;
+    position: relative;
+}
+
+.economic-icon::after {
+    content: '';
+    width: 20px;
+    height: 2px;
+    background: white;
+    position: absolute;
+    top: 30px;
+    box-shadow: 0 8px 0 white, 0 16px 0 white;
+}
+
+.health-icon {
+    background: linear-gradient(135deg, #ec4899 0%, #db2777 100%);
+}
+
+.health-icon::before {
+    content: '';
+    width: 20px;
+    height: 20px;
+    background: white;
+    transform: rotate(45deg);
+    position: absolute;
+    top: 25px;
+    left: 22px;
+}
+
+.health-icon::after {
+    content: '';
+    width: 20px;
+    height: 20px;
+    background: white;
+    transform: rotate(45deg);
+    position: absolute;
+    top: 25px;
+    right: 22px;
+    border-radius: 50% 50% 0 0;
 }
 
 .eval-card h3 {
@@ -697,7 +946,27 @@ body {
 }
 
 .conclusion-icon {
-    font-size: 2rem;
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.check-icon::before {
+    content: '';
+    width: 12px;
+    height: 6px;
+    border-left: 3px solid white;
+    border-bottom: 3px solid white;
+    transform: rotate(-45deg);
+    position: absolute;
+    top: 10px;
+    left: 8px;
 }
 
 .conclusion-item p {
@@ -779,6 +1048,7 @@ html {
         opacity: 0;
         transform: translateY(30px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
