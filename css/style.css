@@ -991,6 +991,233 @@ body {
     line-height: 1.6;
 }
 
+/* References Section */
+.references-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.reference-category {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.ref-category-title {
+    font-size: 1.75rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.reference-card {
+    background: var(--light-bg);
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    border-left: 4px solid var(--primary-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reference-card:hover {
+    transform: translateX(5px);
+    box-shadow: var(--shadow);
+}
+
+.reference-card:last-child {
+    margin-bottom: 0;
+}
+
+.ref-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.ref-number {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.ref-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.ref-content {
+    padding: 1.5rem;
+}
+
+.ref-content p {
+    margin-bottom: 0.75rem;
+    color: var(--text-dark);
+}
+
+.ref-source,
+.ref-topic,
+.ref-date,
+.ref-application {
+    font-size: 0.95rem;
+}
+
+.ref-link a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.ref-link a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+.ref-data-used {
+    background: white;
+    padding: 1rem;
+    border-radius: 6px;
+    margin: 1rem 0;
+}
+
+.ref-data-used strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.ref-data-used ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ref-data-used li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--text-dark);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.ref-data-used li:last-child {
+    border-bottom: none;
+}
+
+.ref-data-used li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+.ref-application {
+    color: var(--text-light);
+    font-style: italic;
+    margin-top: 0.75rem;
+}
+
+/* Methodology Note */
+.methodology-note {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 2.5rem;
+    border-radius: 12px;
+    margin-top: 3rem;
+    border: 2px solid var(--border-color);
+}
+
+.methodology-note h3 {
+    font-size: 1.75rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.methodology-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.methodology-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.methodology-item h4 {
+    font-size: 1.125rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.methodology-item ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.methodology-item li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--text-dark);
+}
+
+.methodology-item li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+/* Disclaimer Box */
+.disclaimer-box {
+    background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+    border: 2px solid #f59e0b;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+.disclaimer-box h4 {
+    font-size: 1.25rem;
+    color: #d97706;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.disclaimer-box h4::before {
+    content: "⚠";
+    font-size: 1.5rem;
+}
+
+.disclaimer-box p {
+    color: #92400e;
+    line-height: 1.6;
+    margin: 0;
+}
+
 /* Footer */
 .footer {
     background: var(--dark-bg);
